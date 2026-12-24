@@ -7,3 +7,6 @@ def get_welcome_message():
 
 if __name__ == "__main__":
     print(f"{APP_NAME} v{VERSION}: {get_welcome_message()}")
+
+def name():
+    return "Jeejo"
